@@ -1,0 +1,20 @@
+feature_extractor:
+  in_channels: 3
+  filters: ["SRM", "Sobel", "Noiseprint", "Bayar"]
+
+feature_fusion:
+  dense_embedding_dim: 512
+  patch_size: 16
+  hidden_dim: 512
+  num_heads: 8
+  dropout: 0.0
+
+sem_frs_enhancement:
+  sam_channels: 256
+
+seg_refinement:
+  embed_dim: 512
+  num_heads: 8
+  num_iterations: 3
+  dropout: 0.0
+  patch_sizes: [16,16,16]

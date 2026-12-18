@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and checkpoints
+logs/
+runs/
+wandb/
+*.log
+*.ckpt
+ckpt_model_*/
+final_checkpoint/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Datasets and large artifacts
+dataset/
+datasets/
+vis_output/
+output/
+outputs/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+

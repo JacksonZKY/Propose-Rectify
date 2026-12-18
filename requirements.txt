@@ -1,0 +1,16 @@
+deepspeed
+einops
+huggingface_hub
+numpy
+opencv-python
+packaging
+peft
+Pillow
+pyyaml
+safetensors
+sentencepiece
+tensorboard
+torch
+torchvision
+tqdm
+transformers
